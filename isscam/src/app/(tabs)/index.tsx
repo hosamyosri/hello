@@ -26,7 +26,12 @@ export default function CheckScreen() {
   }), [history]);
 
   const onPaste = async () => {
-    const value = await Clipboard.getStringAsync();
+    let value = '';
+    try {
+      value = await Clipboard.getStringAsync();
+    } catch {
+      // clipboard access can be refused (e.g. some browsers); user can still paste manually
+    }
     if (value) {
       setText(value);
       setKind(detectKind(value));

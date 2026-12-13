@@ -46,7 +46,7 @@ export default function ResultScreen() {
 
   const onShare = () => Share.share({
     message: `isScam? check: "${copy.title}" (risk ${result.score}/100) — ${result.category}.\n\nChecked: ${result.input.slice(0, 200)}\n\nStay safe: never share passwords or one-time codes.`,
-  });
+  }).catch(() => {});
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.bg }}>

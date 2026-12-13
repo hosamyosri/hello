@@ -15,11 +15,11 @@ export default function TabsLayout() {
         headerShown: false,
         tabBarActiveTintColor: colors.primary,
         tabBarInactiveTintColor: colors.textFaint,
-        tabBarLabelStyle: { fontSize: 11, fontWeight: '700' },
+        tabBarLabelStyle: { fontSize: 11, fontWeight: '700', lineHeight: 16 },
         tabBarStyle: {
           backgroundColor: '#fff',
           borderTopColor: colors.border,
-          height: Platform.OS === 'ios' ? 88 : 68,
+          height: Platform.OS === 'ios' ? 88 : 72,
           paddingTop: 8,
           paddingBottom: Platform.OS === 'ios' ? 28 : 10,
         },
