@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "isScam?",
+    "slug": "isscam",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.isscam.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#2A1A8A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.isscam.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180,
+          "backgroundColor": "#0B1033"
+        }
+      ]
+    ],
+    "scheme": "isscam",
+    "backgroundColor": "#F4F6FB",
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
